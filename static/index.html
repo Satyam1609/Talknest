@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TalkNest — someone to talk to, whenever you need it</title>
+  <meta name="description" content="Chat, call or video with therapists, coaches, language partners and friendly listeners. Pay per minute or book a time — refunded automatically if they don't show.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='28' fill='%23ff6b4a'/><path d='M28 34h44a8 8 0 0 1 8 8v20a8 8 0 0 1-8 8H48l-14 11v-11h-6a8 8 0 0 1-8-8V42a8 8 0 0 1 8-8z' fill='white'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="brand"><span class="logo"><svg viewBox="0 0 100 100"><path d="M24 30h52a10 10 0 0 1 10 10v22a10 10 0 0 1-10 10H50L34 85V72h-10a10 10 0 0 1-10-10V40a10 10 0 0 1 10-10z" fill="currentColor"/></svg></span>TalkNest</a>
+    <div class="topright"><button class="globe" id="globe" aria-label="Region and currency">🌐</button><button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button></div>
+    <nav id="nav"></nav>
+  </header>
+  <main id="view"></main>
+  <footer class="footer">
+    <div class="footer-in">
+      <div><a href="#/" class="brand"><span class="logo"><svg viewBox="0 0 100 100"><path d="M24 30h52a10 10 0 0 1 10 10v22a10 10 0 0 1-10 10H50L34 85V72h-10a10 10 0 0 1-10-10V40a10 10 0 0 1 10-10z" fill="currentColor"/></svg></span>TalkNest</a>
+        <p class="muted small"><span data-i18n="f.tag">Real people. Real conversations.</span><br><span data-i18n="f.crisis">Not an emergency service — in a crisis, call your local emergency number.</span></p></div>
+      <div><b data-i18n="f.explore">Explore</b><a href="#/" data-i18n="nav.browse">Browse people</a><a href="#/how" data-i18n="nav.how">How it works</a></div>
+      <div><b data-i18n="f.providers">Providers</b><a href="#/signup?provider" data-i18n="nav.become">Become a provider</a><a href="#/how" data-i18n="f.fees">Fees &amp; payouts</a></div>
+      <div><b data-i18n="f.trust">Trust</b><a href="#/guidelines" data-i18n="f.guidelines">Community guidelines</a><a href="#/how" data-i18n="f.refunds">Refund protection</a></div>
+    </div>
+  </footer>
+  <div id="modal-root"></div>
+  <div id="toast"></div>
+  <script src="/static/i18n.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# One-click deploy on Render (render.com): New → Blueprint → point at this repo.
+services:
+  - type: web
+    name: talknest
+    runtime: docker
+    plan: starter            # needs a paid plan for the persistent disk
+    healthCheckPath: /api/meta
+    envVars:
+      - key: SEED_DEMO
+        value: "1"           # demo profiles; set to 0 before real users arrive
+      - key: ADMIN_EMAIL
+        sync: false          # Render asks you for this on first deploy
+      - key: ADMIN_PASSWORD
+        generateValue: true  # random; see it under Environment in the Render dashboard
+    disk:
+      name: talknest-data
+      mountPath: /data
+      sizeGB: 1

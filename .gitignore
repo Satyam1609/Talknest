@@ -1,0 +1,4 @@
+talknest.db
+__pycache__/
+uploads/
+.env
